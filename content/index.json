@@ -420,6 +420,21 @@
                 "en": "Why there is an article, and the \"einen\" + verb construction."
               },
               "updated": "2026-11-19"
+            },
+            {
+              "slug": "deutsch/modalpartikeln",
+              "type": "rule",
+              "title": {
+                "uk": "Модальні частки",
+                "ru": "Модальные частицы",
+                "en": "Modal particles"
+              },
+              "desc": {
+                "uk": "denn, doch, bloß, nämlich, so — що вони додають до речення.",
+                "ru": "denn, doch, bloß, nämlich, so — что они добавляют к предложению.",
+                "en": "denn, doch, bloß, nämlich, so — what they add to a sentence."
+              },
+              "updated": "2026-12-03"
             }
           ]
         },
@@ -495,6 +510,21 @@
                 "en": "How Raum, Platz and Zimmer differ and the two meanings of Karten."
               },
               "updated": "2026-11-19"
+            },
+            {
+              "slug": "deutsch/slang-dialekty",
+              "type": "word",
+              "title": {
+                "uk": "Сленг і діалекти",
+                "ru": "Сленг и диалекты",
+                "en": "Slang and dialects"
+              },
+              "desc": {
+                "uk": "Розмовні слова та швабські, баварські, берлінські й кельнські вислови.",
+                "ru": "Разговорные слова и швабские, баварские, берлинские и кёльнские выражения.",
+                "en": "Colloquial words and Swabian, Bavarian, Berlin and Cologne expressions."
+              },
+              "updated": "2026-12-03"
             }
           ]
         },
@@ -510,7 +540,98 @@
             "ru": "Домашние задания и мои ошибки в них.",
             "en": "Homework and my mistakes in it."
           },
-          "pages": []
+          "pages": [
+            {
+              "slug": "deutsch/razbor-jobcenter",
+              "type": "fix",
+              "title": {
+                "uk": "Розмова в Jobcenter",
+                "ru": "Разговор в Jobcenter",
+                "en": "Jobcenter conversation"
+              },
+              "desc": {
+                "uk": "Мої помилки, готові фрази й чому потрібен B2.",
+                "ru": "Мои ошибки, готовые фразы и почему нужен B2.",
+                "en": "My mistakes, ready phrases and why B2 is needed."
+              },
+              "updated": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "title": {
+            "uk": "Країна і життя",
+            "ru": "Страна и жизнь",
+            "en": "Country and life"
+          },
+          "icon": "🏛️",
+          "desc": {
+            "uk": "Orientierungskurs: політика, економіка, практичні питання.",
+            "ru": "Orientierungskurs: политика, экономика, практические вопросы.",
+            "en": "Orientierungskurs: politics, economy, practical matters."
+          },
+          "pages": [
+            {
+              "slug": "deutsch/orientierung-wahlen",
+              "type": "rule",
+              "title": {
+                "uk": "Хто кого обирає",
+                "ru": "Кто кого выбирает",
+                "en": "Who elects whom"
+              },
+              "desc": {
+                "uk": "Bundestag, канцлер, президент, два голоси й зарплати.",
+                "ru": "Bundestag, канцлер, президент, два голоса и зарплаты.",
+                "en": "Bundestag, chancellor, president, two votes and salaries."
+              },
+              "updated": "2026-12-03"
+            },
+            {
+              "slug": "deutsch/grundgesetz-art20",
+              "type": "rule",
+              "title": {
+                "uk": "Grundgesetz, стаття 20",
+                "ru": "Grundgesetz, статья 20",
+                "en": "Grundgesetz, Article 20"
+              },
+              "desc": {
+                "uk": "П'ять принципів держави й відповіді до тесту.",
+                "ru": "Пять принципов государства и ответы к тесту.",
+                "en": "The five principles of the state and answers for the test."
+              },
+              "updated": "2026-12-03"
+            },
+            {
+              "slug": "deutsch/soziale-marktwirtschaft",
+              "type": "rule",
+              "title": {
+                "uk": "Soziale Marktwirtschaft",
+                "ru": "Soziale Marktwirtschaft",
+                "en": "Soziale Marktwirtschaft"
+              },
+              "desc": {
+                "uk": "Де втручається держава, цілі й порівняння з США.",
+                "ru": "Где вмешивается государство, цели и сравнение с США.",
+                "en": "Where the state steps in, goals and a comparison with the USA."
+              },
+              "updated": "2026-12-03"
+            },
+            {
+              "slug": "deutsch/wohngeld",
+              "type": "rule",
+              "title": {
+                "uk": "Wohngeld",
+                "ru": "Wohngeld",
+                "en": "Wohngeld"
+              },
+              "desc": {
+                "uk": "Куди звертатися в Штутгарті й що варто знати.",
+                "ru": "Куда обращаться в Штутгарте и что стоит знать.",
+                "en": "Where to apply in Stuttgart and what to know."
+              },
+              "updated": "2026-12-03"
+            }
+          ]
         },
         {
           "title": {
