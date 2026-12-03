@@ -602,6 +602,21 @@
               "updated": "2026-12-03"
             },
             {
+              "slug": "deutsch/grundrechte",
+              "type": "word",
+              "title": {
+                "uk": "Grundrechte і слова з Bund",
+                "ru": "Grundrechte и слова с Bund",
+                "en": "Grundrechte and Bund words"
+              },
+              "desc": {
+                "uk": "Основні права, державні посади і слова з тексту про Grundgesetz.",
+                "ru": "Основные права, государственные должности и слова из текста о Grundgesetz.",
+                "en": "Basic rights, state offices and words from the Grundgesetz text."
+              },
+              "updated": "2026-12-03"
+            },
+            {
               "slug": "deutsch/soziale-marktwirtschaft",
               "type": "rule",
               "title": {
