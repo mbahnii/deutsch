@@ -555,6 +555,21 @@
                 "en": "My mistakes, ready phrases and why B2 is needed."
               },
               "updated": "2026-12-03"
+            },
+            {
+              "slug": "deutsch/mathe-aufgaben",
+              "type": "word",
+              "title": {
+                "uk": "Математика німецькою",
+                "ru": "Математика на немецком",
+                "en": "Maths in German"
+              },
+              "desc": {
+                "uk": "Дужки й лінійні функції: 11 завдань, слова та відповіді.",
+                "ru": "Скобки и линейные функции: 11 заданий, слова и ответы.",
+                "en": "Brackets and linear functions: 11 tasks, words and answers."
+              },
+              "updated": "2026-12-14"
             }
           ]
         },
