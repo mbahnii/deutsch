@@ -191,6 +191,21 @@
                 "en": "Mixing du and Sie and other mistakes in an informal letter."
               },
               "updated": "2026-11-19"
+            },
+            {
+              "slug": "dtz/razbor-handy",
+              "type": "fix",
+              "title": {
+                "uk": "Лист колезі про телефон",
+                "ru": "Письмо коллеге о телефоне",
+                "en": "Letter to a colleague about a phone"
+              },
+              "desc": {
+                "uk": "Три листи на одне завдання: помилки, оцінки, Liebe чи Sehr geehrte.",
+                "ru": "Три письма на одно задание: ошибки, оценки, Liebe или Sehr geehrte.",
+                "en": "Three letters for one task: mistakes, scores, Liebe or Sehr geehrte."
+              },
+              "updated": "2026-12-19"
             }
           ]
         },
@@ -266,6 +281,21 @@
                 "en": "A 2-minute template and typical mistakes."
               },
               "updated": "2026-11-19"
+            },
+            {
+              "slug": "dtz/sprechen-razbor-feier",
+              "type": "fix",
+              "title": {
+                "uk": "Teil 3: плануємо свято",
+                "ru": "Teil 3: планируем праздник",
+                "en": "Teil 3: planning a party"
+              },
+              "desc": {
+                "uk": "Мої помилки в діалозі, підсумок і як звучати вище за B1.",
+                "ru": "Мои ошибки в диалоге, итог и как звучать выше B1.",
+                "en": "My mistakes in the dialogue, a summary and how to sound above B1."
+              },
+              "updated": "2026-12-19"
             }
           ]
         },
@@ -385,11 +415,11 @@
                 "en": "Möchte, wollte, mochte"
               },
               "desc": {
-                "uk": "Чому «möchtete» немає і як сказати «хотів» у минулому.",
-                "ru": "Почему «möchtete» нет и как сказать «хотел» в прошлом.",
-                "en": "Why \"möchtete\" doesn't exist and how to say \"wanted\" in the past."
+                "uk": "Чим відрізняються möchte, wollte, mochte, і коли mögen означає «хотіти».",
+                "ru": "Чем отличаются möchte, wollte, mochte, и когда mögen значит «хотеть».",
+                "en": "The difference between möchte, wollte, mochte, and when mögen means \"want\"."
               },
-              "updated": "2026-11-13"
+              "updated": "2026-12-19"
             },
             {
               "slug": "deutsch/prityazhatelnye",
@@ -430,11 +460,41 @@
                 "en": "Modal particles"
               },
               "desc": {
-                "uk": "denn, doch, bloß, nämlich, so — що вони додають до речення.",
-                "ru": "denn, doch, bloß, nämlich, so — что они добавляют к предложению.",
-                "en": "denn, doch, bloß, nämlich, so — what they add to a sentence."
+                "uk": "denn, doch, bloß, nämlich; doch nicht etwa і etwa ≠ etwas.",
+                "ru": "denn, doch, bloß, nämlich; doch nicht etwa и etwa ≠ etwas.",
+                "en": "denn, doch, bloß, nämlich; doch nicht etwa and etwa ≠ etwas."
               },
-              "updated": "2026-12-03"
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "deutsch/als-ob",
+              "type": "rule",
+              "title": {
+                "uk": "Als ob: ніби",
+                "ru": "Als ob: будто",
+                "en": "Als ob: as if"
+              },
+              "desc": {
+                "uk": "als ob + Konjunktiv II: hätte, wäre, würde; і як кажуть без ob.",
+                "ru": "als ob + Konjunktiv II: hätte, wäre, würde; и как говорят без ob.",
+                "en": "als ob + Konjunktiv II: hätte, wäre, würde; and how people say it without ob."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "deutsch/n-deklination",
+              "type": "rule",
+              "title": {
+                "uk": "N-Deklination",
+                "ru": "N-Deklination",
+                "en": "N-Deklination"
+              },
+              "desc": {
+                "uk": "Чому dem Namen, dem Kollegen, dem Herrn.",
+                "ru": "Почему dem Namen, dem Kollegen, dem Herrn.",
+                "en": "Why dem Namen, dem Kollegen, dem Herrn."
+              },
+              "updated": "2026-12-19"
             }
           ]
         },
@@ -464,7 +524,7 @@
                 "ru": "informieren über, sich erkundigen nach… и похожие слова, которые я путаю.",
                 "en": "informieren über, sich erkundigen nach… and similar words I mix up."
               },
-              "updated": "2026-11-19"
+              "updated": "2026-12-19"
             },
             {
               "slug": "deutsch/slova-dom",
@@ -525,6 +585,36 @@
                 "en": "Colloquial words and Swabian, Bavarian, Berlin and Cologne expressions."
               },
               "updated": "2026-12-03"
+            },
+            {
+              "slug": "deutsch/razgovornye-slova",
+              "type": "word",
+              "title": {
+                "uk": "Розмовні слова",
+                "ru": "Разговорные слова",
+                "en": "Everyday spoken words"
+              },
+              "desc": {
+                "uk": "weg, längst, wieso, sowas, woanders, aus Versehen та інші.",
+                "ru": "weg, längst, wieso, sowas, woanders, aus Versehen и другие.",
+                "en": "weg, längst, wieso, sowas, woanders, aus Versehen and more."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "deutsch/spaetzle",
+              "type": "word",
+              "title": {
+                "uk": "Шпецле і кухня",
+                "ru": "Шпецле и кухня",
+                "en": "Spätzle and food"
+              },
+              "desc": {
+                "uk": "Яке борошно брати, пропорція і слова до рецепта.",
+                "ru": "Какую муку брать, пропорция и слова к рецепту.",
+                "en": "Which flour to use, the ratio and words for the recipe."
+              },
+              "updated": "2026-12-19"
             }
           ]
         },
@@ -557,6 +647,36 @@
               "updated": "2026-12-03"
             },
             {
+              "slug": "deutsch/razbor-gutes",
+              "type": "fix",
+              "title": {
+                "uk": "Складне речення",
+                "ru": "Сложное предложение",
+                "en": "A difficult sentence"
+              },
+              "desc": {
+                "uk": "Рамка з hervorbringen, nur Gutes, kein … mehr і слова.",
+                "ru": "Рамка с hervorbringen, nur Gutes, kein … mehr и слова.",
+                "en": "The hervorbringen frame, nur Gutes, kein … mehr and words."
+              },
+              "updated": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title": {
+            "uk": "Математика німецькою",
+            "ru": "Математика на немецком",
+            "en": "Maths in German"
+          },
+          "icon": "➗",
+          "desc": {
+            "uk": "Завдання і Fachbegriffe з математики.",
+            "ru": "Задания и Fachbegriffe по математике.",
+            "en": "Exercises and maths Fachbegriffe."
+          },
+          "pages": [
+            {
               "slug": "deutsch/mathe-aufgaben",
               "type": "word",
               "title": {
@@ -575,15 +695,62 @@
         },
         {
           "title": {
-            "uk": "Країна і життя",
-            "ru": "Страна и жизнь",
-            "en": "Country and life"
+            "uk": "Про сайт",
+            "ru": "О сайте",
+            "en": "About the site"
           },
-          "icon": "🏛️",
+          "icon": "📌",
+          "hidden": true,
+          "pages": [
+            {
+              "slug": "deutsch/o-sajte",
+              "type": "",
+              "title": {
+                "uk": "Як влаштований сайт",
+                "ru": "Как устроен сайт",
+                "en": "How the site works"
+              },
+              "desc": {
+                "uk": "",
+                "ru": "",
+                "en": ""
+              },
+              "updated": "2026-11-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leben",
+      "icon": "🏛️",
+      "title": {
+        "uk": "Leben in Deutschland",
+        "ru": "Leben in Deutschland",
+        "en": "Leben in Deutschland"
+      },
+      "short": {
+        "uk": "Leben in Deutschland",
+        "ru": "Leben in Deutschland",
+        "en": "Leben in Deutschland"
+      },
+      "description": {
+        "uk": "Orientierungskurs: політика, історія і суспільство Німеччини, слова до тесту.",
+        "ru": "Orientierungskurs: политика, история и общество Германии, слова к тесту.",
+        "en": "Orientierungskurs: German politics, history and society, with words for the test."
+      },
+      "groups": [
+        {
+          "title": {
+            "uk": "Політика і держава",
+            "ru": "Политика и государство",
+            "en": "Politics and the state"
+          },
+          "icon": "⚖️",
           "desc": {
-            "uk": "Orientierungskurs: політика, економіка, практичні питання.",
-            "ru": "Orientierungskurs: политика, экономика, практические вопросы.",
-            "en": "Orientierungskurs: politics, economy, practical matters."
+            "uk": "Конституція, вибори, ЄС.",
+            "ru": "Конституция, выборы, ЕС.",
+            "en": "Constitution, elections, the EU."
           },
           "pages": [
             {
@@ -632,6 +799,126 @@
               "updated": "2026-12-03"
             },
             {
+              "slug": "leben/eu-schengen",
+              "type": "rule",
+              "title": {
+                "uk": "ЄС і Шенген",
+                "ru": "ЕС и Шенген",
+                "en": "The EU and Schengen"
+              },
+              "desc": {
+                "uk": "Прапор, гімн, хронологія вступу, Європарламент і пастки в тесті.",
+                "ru": "Флаг, гимн, хронология вступления, Европарламент и ловушки в тесте.",
+                "en": "Flag, anthem, membership timeline, the European Parliament and test traps."
+              },
+              "updated": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title": {
+            "uk": "Історія",
+            "ru": "История",
+            "en": "History"
+          },
+          "icon": "📜",
+          "desc": {
+            "uk": "Нацизм, Європа після 1945, поділ і об'єднання.",
+            "ru": "Нацизм, Европа после 1945, раздел и объединение.",
+            "en": "Nazism, Europe after 1945, division and reunification."
+          },
+          "pages": [
+            {
+              "slug": "leben/ns-zeit",
+              "type": "rule",
+              "title": {
+                "uk": "Націонал-соціалізм",
+                "ru": "Национал-социализм",
+                "en": "National Socialism"
+              },
+              "desc": {
+                "uk": "Rassismus, Gleichschaltung, Führerprinzip і ознаки фашизму.",
+                "ru": "Rassismus, Gleichschaltung, Führerprinzip и признаки фашизма.",
+                "en": "Rassismus, Gleichschaltung, Führerprinzip and the features of fascism."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "leben/europa-nach-1945",
+              "type": "rule",
+              "title": {
+                "uk": "Європа після 1945",
+                "ru": "Европа после 1945",
+                "en": "Europe after 1945"
+              },
+              "desc": {
+                "uk": "Конспект фільму: від Потсдама до ЄС, хронологія і слова.",
+                "ru": "Конспект фильма: от Потсдама до ЕС, хронология и слова.",
+                "en": "Film notes: from Potsdam to the EU, timeline and words."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "leben/mauerfall",
+              "type": "rule",
+              "title": {
+                "uk": "Падіння муру",
+                "ru": "Падение стены",
+                "en": "The fall of the Wall"
+              },
+              "desc": {
+                "uk": "Три дати для тесту, спогади очевидців і слова.",
+                "ru": "Три даты для теста, воспоминания очевидцев и слова.",
+                "en": "Three dates for the test, eyewitness memories and words."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "leben/geschichte-wortschatz",
+              "type": "word",
+              "title": {
+                "uk": "Слова до історії",
+                "ru": "Слова к истории",
+                "en": "History vocabulary"
+              },
+              "desc": {
+                "uk": "Іменники, дієслова з трьома формами і прикметники до теми.",
+                "ru": "Существительные, глаголы с тремя формами и прилагательные к теме.",
+                "en": "Nouns, verbs with three forms and adjectives for the topic."
+              },
+              "updated": "2026-12-19"
+            },
+            {
+              "slug": "leben/lesetipps",
+              "type": "phr",
+              "title": {
+                "uk": "Що почитати",
+                "ru": "Что почитать",
+                "en": "What to read"
+              },
+              "desc": {
+                "uk": "Тексти bpb простою мовою, книжки B1 і матеріали B2.",
+                "ru": "Тексты bpb простым языком, книги B1 и материалы B2.",
+                "en": "bpb texts in plain language, B1 books and B2 materials."
+              },
+              "updated": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "title": {
+            "uk": "Суспільство і побут",
+            "ru": "Общество и быт",
+            "en": "Society and daily life"
+          },
+          "icon": "🏠",
+          "desc": {
+            "uk": "Економіка, сім'я, допомоги.",
+            "ru": "Экономика, семья, пособия.",
+            "en": "Economy, family, benefits."
+          },
+          "pages": [
+            {
               "slug": "deutsch/soziale-marktwirtschaft",
               "type": "rule",
               "title": {
@@ -647,6 +934,21 @@
               "updated": "2026-12-03"
             },
             {
+              "slug": "leben/familienformen",
+              "type": "word",
+              "title": {
+                "uk": "Форми сім'ї",
+                "ru": "Формы семьи",
+                "en": "Family types"
+              },
+              "desc": {
+                "uk": "ledig, geschieden, Patchwork-Familie та інші слова з анкет.",
+                "ru": "ledig, geschieden, Patchwork-Familie и другие слова из анкет.",
+                "en": "ledig, geschieden, Patchwork-Familie and other form words."
+              },
+              "updated": "2026-12-19"
+            },
+            {
               "slug": "deutsch/wohngeld",
               "type": "rule",
               "title": {
@@ -660,32 +962,6 @@
                 "en": "Where to apply in Stuttgart and what to know."
               },
               "updated": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "title": {
-            "uk": "Про сайт",
-            "ru": "О сайте",
-            "en": "About the site"
-          },
-          "icon": "📌",
-          "hidden": true,
-          "pages": [
-            {
-              "slug": "deutsch/o-sajte",
-              "type": "",
-              "title": {
-                "uk": "Як влаштований сайт",
-                "ru": "Как устроен сайт",
-                "en": "How the site works"
-              },
-              "desc": {
-                "uk": "",
-                "ru": "",
-                "en": ""
-              },
-              "updated": "2026-11-11"
             }
           ]
         }

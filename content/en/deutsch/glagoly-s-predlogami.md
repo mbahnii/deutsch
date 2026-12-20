@@ -102,3 +102,42 @@ In the Dativ plural almost all nouns take -n: *bei den Spielen, mit den Eltern*.
 | sich beschweren über + Akkusativ | complain about | *Ich muss mich über die Lieferung beschweren.* |
 
 See also [Letter rules](#/dtz/pisma-pravila).
+
+## suchen nach: why nach
+
+*Ich suche **nach** einer Ausbildung.* — I'm looking for an apprenticeship.
+
+Here **nach** doesn't mean "after" but **direction towards a goal**, as in *Ich fahre nach Berlin*. My thoughts and actions point towards what I want to get or find out.
+
+🇩🇪 *nach = in Richtung von etwas, was ich haben oder wissen will*
+
+A whole group of verbs works the same way:
+
+| Verb | Translation | Example |
+| --- | --- | --- |
+| **suchen nach** + Dativ | to look for | *Sie sucht nach ihrem Handy.* |
+| **fragen nach** + Dativ | to ask about | *Er fragt nach dem Weg.* |
+| **greifen nach** + Dativ | to reach for | *Das Baby greift nach dem Handy.* |
+| **sich sehnen nach** + Dativ | to long for | *Ich sehne mich nach dem Sommer.* |
+
+### Why Dativ if there is no "to whom?"
+
+The question "to whom?" works when the Dativ stands **without a preposition**: *Ich helfe **dir**.* When there is a preposition, the preposition decides the case. **nach** always takes the Dativ, like *mit, aus, bei, von, zu, seit*.
+
+You ask: ***Wonach** suchst du?* (about a thing), ***Nach wem** suchst du?* (about a person).
+
+In everyday speech you can drop *nach*: *Ich suche eine Ausbildung* (Akkusativ). People say this even more often; *suchen nach* stresses the act of searching.
+
+## suchen or durchsuchen
+
+- *Ich **suche** die Datei.* — I'm looking for the file (the goal: the file)
+- *Ich **durchsuche** den Computer.* — I'm searching the whole computer (the place where I search)
+
+## sich auskennen mit
+
+**sich mit etwas (Dativ) auskennen** = to know a lot about something. You can't say this with *kennen*.
+
+- **kennen** — to know someone or something: *Ich kenne diese App.*
+- **sich auskennen mit** — to know well and be able to use: *Ich kenne mich mit Handys gut **aus**.*
+- **kennenlernen** — to get to know for the first time: *Ich möchte die Einstellungen kennenlernen.*
+- **zurechtkommen mit** — to cope with: *Mit dem neuen Handy komme ich nicht zurecht.*

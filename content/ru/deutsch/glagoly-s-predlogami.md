@@ -102,3 +102,42 @@
 | sich beschweren über + Akkusativ | жаловаться на | *Ich muss mich über die Lieferung beschweren.* |
 
 См. также [Правила письма](#/dtz/pisma-pravila).
+
+## suchen nach: почему nach
+
+*Ich suche **nach** einer Ausbildung.* — Я ищу Ausbildung.
+
+**nach** здесь значит не «после», а **направление к цели**, как в *Ich fahre nach Berlin*. Мысли и действия направлены к тому, что я хочу получить или узнать.
+
+🇩🇪 *nach = in Richtung von etwas, was ich haben oder wissen will*
+
+Такая же логика у целой группы глаголов:
+
+| Глагол | Перевод | Пример |
+| --- | --- | --- |
+| **suchen nach** + Dativ | искать | *Sie sucht nach ihrem Handy.* |
+| **fragen nach** + Dativ | спрашивать о | *Er fragt nach dem Weg.* |
+| **greifen nach** + Dativ | тянуться рукой к | *Das Baby greift nach dem Handy.* |
+| **sich sehnen nach** + Dativ | тосковать по | *Ich sehne mich nach dem Sommer.* |
+
+### Почему Dativ, если нет «кому?»
+
+Вопрос «кому?» работает, когда Dativ стоит **без предлога**: *Ich helfe **dir**.* Когда есть предлог, падеж определяет он. **nach** всегда требует Dativ, как и *mit, aus, bei, von, zu, seit*.
+
+Спрашивают так: ***Wonach** suchst du?* (о вещи), ***Nach wem** suchst du?* (о человеке).
+
+В быту можно и без *nach*: *Ich suche eine Ausbildung* (Akkusativ). Так говорят даже чаще; *suchen nach* подчёркивает сам процесс поиска.
+
+## suchen или durchsuchen
+
+- *Ich **suche** die Datei.* — ищу файл (цель: файл)
+- *Ich **durchsuche** den Computer.* — обыскиваю весь компьютер (место, где ищу)
+
+## sich auskennen mit
+
+**sich mit etwas (Dativ) auskennen** = хорошо разбираться в чём-то. С *kennen* так не говорят.
+
+- **kennen** — знать кого-то или что-то: *Ich kenne diese App.*
+- **sich auskennen mit** — хорошо знать и уметь пользоваться: *Ich kenne mich mit Handys gut **aus**.*
+- **kennenlernen** — знакомиться впервые: *Ich möchte die Einstellungen kennenlernen.*
+- **zurechtkommen mit** — справляться: *Mit dem neuen Handy komme ich nicht zurecht.*

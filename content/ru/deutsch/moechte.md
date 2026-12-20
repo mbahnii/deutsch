@@ -23,3 +23,36 @@
 - ❌ *Ich möchtete gestern …* → ✅ *Ich **wollte** gestern …*
 
 Прошедшее от «хотеть» — всегда **wollte**.
+
+## mögen = хотеть
+
+**möchte** происходит от **mögen**: это его Konjunktiv II.
+
+| Infinitiv | Präteritum | Konjunktiv II |
+| --- | --- | --- |
+| haben | hatte | hätte |
+| **mögen** | **mochte** | **möchte** |
+
+Поэтому в *mögen* тоже есть значение «хотеть»:
+
+1. **mögen + существительное** = нравиться, любить
+   - *Ich mag Musik.* — Мне нравится музыка.
+   - *Ich mag dich.* — Ты мне нравишься.
+2. **mögen + глагол** = хотеть, иметь желание (разговорное, особенно на юге Германии)
+   - *Ich mag heute nicht kochen.* — Я сегодня не хочу готовить.
+   - *Magst du mitkommen?* — Хочешь пойти с нами?
+
+### Ich mag nicht mehr!
+
+🇩🇪 Ich habe keine Lust und keine Kraft mehr. — С меня хватит! Я больше не хочу!
+
+Здесь просто пропущен глагол: *Ich mag nicht mehr **(weitermachen)***. Существительного нет, поэтому это «хотеть», а не «нравиться». За столом эта фраза часто значит «я уже наелся».
+
+- *Ich mag **den Computer** nicht mehr.* — Мне больше не нравится компьютер.
+- *Ich mag nicht mehr.* — С меня хватит.
+
+### Насколько сильное желание
+
+- *Ich **will** nicht mehr.* — сильно, прямо
+- *Ich **mag** nicht mehr.* — мягче, устало
+- *Ich **möchte** nicht mehr.* — вежливо: *Nein danke, ich möchte nichts mehr.*

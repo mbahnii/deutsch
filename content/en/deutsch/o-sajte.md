@@ -2,12 +2,13 @@
 
 Everything useful from my chats with Claude about German is collected here.
 
-## Two sections
+## Three sections
 
 | Section | What is inside |
 | --- | --- |
 | **DTZ — exam** | Exam format, letters, the speaking part, breakdowns of exam tasks |
-| **German language** | Grammar, words and phrases, homework |
+| **German language** | Grammar, words and phrases, homework, maths in German |
+| **Leben in Deutschland** | Orientierungskurs: German politics, history and society |
 
 ## How to add something new
 

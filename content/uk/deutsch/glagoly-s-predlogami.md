@@ -102,3 +102,42 @@
 | sich beschweren über + Akkusativ | скаржитися на | *Ich muss mich über die Lieferung beschweren.* |
 
 Див. також [Правила листа](#/dtz/pisma-pravila).
+
+## suchen nach: чому nach
+
+*Ich suche **nach** einer Ausbildung.* — Я шукаю Ausbildung.
+
+**nach** тут означає не «після», а **напрямок до мети**, як у *Ich fahre nach Berlin*. Думки й дії спрямовані до того, що я хочу отримати або дізнатися.
+
+🇩🇪 *nach = in Richtung von etwas, was ich haben oder wissen will*
+
+Така сама логіка в цілій групі дієслів:
+
+| Дієслово | 🇺🇦 | Приклад |
+| --- | --- | --- |
+| **suchen nach** + Dativ | шукати | *Sie sucht nach ihrem Handy.* |
+| **fragen nach** + Dativ | питати про | *Er fragt nach dem Weg.* |
+| **greifen nach** + Dativ | тягнутися рукою до | *Das Baby greift nach dem Handy.* |
+| **sich sehnen nach** + Dativ | тужити за | *Ich sehne mich nach dem Sommer.* |
+
+### Чому Dativ, якщо немає «кому?»
+
+Питання «кому?» працює, коли Dativ стоїть **без прийменника**: *Ich helfe **dir**.* Коли є прийменник, відмінок визначає він. **nach** завжди вимагає Dativ, як і *mit, aus, bei, von, zu, seit*.
+
+Питають так: ***Wonach** suchst du?* (про річ), ***Nach wem** suchst du?* (про людину).
+
+У побуті можна й без *nach*: *Ich suche eine Ausbildung* (Akkusativ). Так кажуть навіть частіше; *suchen nach* підкреслює сам процес пошуку.
+
+## suchen чи durchsuchen
+
+- *Ich **suche** die Datei.* — шукаю файл (мета: файл)
+- *Ich **durchsuche** den Computer.* — обшукую весь комп'ютер (місце, де шукаю)
+
+## sich auskennen mit
+
+**sich mit etwas (Dativ) auskennen** = добре розбиратися в чомусь. З *kennen* так не кажуть.
+
+- **kennen** — знати когось чи щось: *Ich kenne diese App.*
+- **sich auskennen mit** — добре знати й уміти користуватися: *Ich kenne mich mit Handys gut **aus**.*
+- **kennenlernen** — знайомитися вперше: *Ich möchte die Einstellungen kennenlernen.*
+- **zurechtkommen mit** — давати собі раду: *Mit dem neuen Handy komme ich nicht zurecht.*

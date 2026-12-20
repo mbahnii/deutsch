@@ -37,6 +37,7 @@
   --violet: #b99cf0; --violet-soft: #2b2340;
 }
 [data-s="deutsch"] { --a: var(--blue); --a-soft: var(--blue-soft); }
+[data-s="leben"] { --a: var(--amber); --a-soft: var(--amber-soft); }
 
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--topbar-h) + 16px); -webkit-text-size-adjust: 100%; }
