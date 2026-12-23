@@ -75,3 +75,14 @@
 
 - Leider **kann ich** nicht kommen.
 - Außerdem **möchte ich** erwähnen, dass …
+
+## während, bevor, nachdem
+
+- **während** — одночасно, той самий час: Drücken Sie keine Taste, während die Installation läuft.
+- **bevor** — зазвичай той самий час: Er hat zehn Stunden gearbeitet, bevor er nach Hause gegangen ist.
+- **nachdem** — дія відбулася раніше, тому час на крок назад
+
+| Головне речення | nachdem … |
+| --- | --- |
+| Sie **geht** zur Arbeit | …, nachdem sie einen Kaffee getrunken **hat** |
+| Sie **ging** zur Arbeit | …, nachdem sie einen Kaffee getrunken **hatte** |

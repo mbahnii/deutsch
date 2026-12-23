@@ -295,7 +295,7 @@
                 "ru": "Мои ошибки в диалоге, итог и как звучать выше B1.",
                 "en": "My mistakes in the dialogue, a summary and how to sound above B1."
               },
-              "updated": "2026-12-19"
+              "updated": "2026-12-23"
             }
           ]
         },
@@ -374,7 +374,7 @@
                 "ru": "После dass, weil, wenn, ob глагол уходит в конец. Вежливые вопросы.",
                 "en": "After dass, weil, wenn, ob the verb goes to the end. Polite questions."
               },
-              "updated": "2026-11-11"
+              "updated": "2026-12-23"
             },
             {
               "slug": "deutsch/daty",
@@ -389,7 +389,7 @@
                 "ru": "Как читать и писать «am 7. Oktober», «vom 2. bis 3.», am или im.",
                 "en": "How to read and write «am 7. Oktober», «vom 2. bis 3.», am or im."
               },
-              "updated": "2026-11-11"
+              "updated": "2026-12-23"
             },
             {
               "slug": "deutsch/sie-vezhlivost",
@@ -495,6 +495,36 @@
                 "en": "Why dem Namen, dem Kollegen, dem Herrn."
               },
               "updated": "2026-12-19"
+            },
+            {
+              "slug": "deutsch/modalnye-konjunktiv",
+              "type": "rule",
+              "title": {
+                "uk": "müssten і sollten",
+                "ru": "müssten и sollten",
+                "en": "müssten and sollten"
+              },
+              "desc": {
+                "uk": "Три форми модальних дієслів і два значення sollte.",
+                "ru": "Три формы модальных глаголов и два значения sollte.",
+                "en": "Three forms of modal verbs and two meanings of sollte."
+              },
+              "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/lassen-von-an",
+              "type": "rule",
+              "title": {
+                "uk": "lassen, von і an",
+                "ru": "lassen, von и an",
+                "en": "lassen, von and an"
+              },
+              "desc": {
+                "uk": "Доручити комусь, від кого і кому.",
+                "ru": "Поручить кому-то, от кого и кому.",
+                "en": "Having something done, from and to whom."
+              },
+              "updated": "2026-12-23"
             }
           ]
         },
@@ -615,6 +645,36 @@
                 "en": "Which flour to use, the ratio and words for the recipe."
               },
               "updated": "2026-12-19"
+            },
+            {
+              "slug": "deutsch/frazy-iz-razgovora",
+              "type": "phr",
+              "title": {
+                "uk": "Фрази з розмови",
+                "ru": "Фразы из разговора",
+                "en": "Conversation phrases"
+              },
+              "desc": {
+                "uk": "stolz auf, es чи das, lauter, ausdrücken та інше.",
+                "ru": "stolz auf, es или das, lauter, ausdrücken и другое.",
+                "en": "stolz auf, es or das, lauter, ausdrücken and more."
+              },
+              "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/shorty-ironiya",
+              "type": "word",
+              "title": {
+                "uk": "Шорти та іронія",
+                "ru": "Шорты и ирония",
+                "en": "Shorts and irony"
+              },
+              "desc": {
+                "uk": "Види шортів і як запитати, чи це жарт.",
+                "ru": "Виды шорт и как спросить, шутка ли это.",
+                "en": "Kinds of shorts and asking if it is a joke."
+              },
+              "updated": "2026-12-23"
             }
           ]
         },

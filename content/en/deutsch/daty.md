@@ -78,3 +78,9 @@ If the preposition does not contract, the article is written separately: **ab de
 - Ein Besichtigungstermin ist vom 2. bis 3. Oktober möglich.
 - Ist am dritten November ein Besichtigungstermin möglich?
 - Ich habe vom zweiten bis zum fünften November Zeit.
+
+## zum, am, ab dem
+
+- **am** 30.9. — an event on that day: Die Party ist am 30.9.
+- **zum** 1.10. — a deadline or official change: Ich kündige zum 1.10.
+- **ab dem** 1.10. — from that day on: Ab dem 1.10. arbeite ich hier.

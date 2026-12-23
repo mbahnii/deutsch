@@ -78,3 +78,9 @@
 - Ein Besichtigungstermin ist vom 2. bis 3. Oktober möglich.
 - Ist am dritten November ein Besichtigungstermin möglich?
 - Ich habe vom zweiten bis zum fünften November Zeit.
+
+## zum, am, ab dem
+
+- **am** 30.9. — подія в цей день: Die Party ist am 30.9.
+- **zum** 1.10. — строк або офіційна зміна: Ich kündige zum 1.10.
+- **ab dem** 1.10. — з цього дня і далі: Ab dem 1.10. arbeite ich hier.

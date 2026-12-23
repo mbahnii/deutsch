@@ -68,3 +68,17 @@ Turn two sentences into one with *obwohl*. After *obwohl* the verb goes to the e
 | **den Zug erwischen** | to catch the train |
 
 See also [Teil 3: dialogues with audio](#/dtz/sprechen-teil3) and [Phrases for conversation](#/dtz/sprechen-frazy).
+
+## Dialogue about a party for the teacher
+
+- A: Wie wäre es, wenn wir eine kleine Überraschungsparty für unsere Kursleiterin machen? Was haltet ihr davon?
+- B: Super Idee! Bevor wir einkaufen, sollten wir aber den Ort klären.
+- A: Wir können gern bei mir feiern. Würdest du das Essen besorgen?
+- B: Klar, das übernehme ich. Könntest du die anderen einladen, während ich einkaufe?
+- A: Ja, darum kümmere ich mich. Nachdem du alles bezahlt hast, teilen wir die Kosten auf.
+- B: Das klingt nach einem guten Plan!
+
+Order: suggest → ask opinion → object with a reason → share tasks → sum up. Objection: Das kommt für mich leider nicht infrage, weil ich am Freitag arbeite. Aber ich könnte …
+
+- klären, etwas: den Ort klären (no über)
+- die anderen, alle anderen (-en after an article)

@@ -75,3 +75,14 @@ If the sentence does not start with the subject (Leider, Außerdem, Bezugnehmend
 
 - Leider **kann ich** nicht kommen.
 - Außerdem **möchte ich** erwähnen, dass …
+
+## während, bevor, nachdem
+
+- **während** — at the same time, same tense: Drücken Sie keine Taste, während die Installation läuft.
+- **bevor** — usually the same tense: Er hat zehn Stunden gearbeitet, bevor er nach Hause gegangen ist.
+- **nachdem** — the action came first, so one tense further back
+
+| Main clause | nachdem … |
+| --- | --- |
+| Sie **geht** zur Arbeit | …, nachdem sie einen Kaffee getrunken **hat** |
+| Sie **ging** zur Arbeit | …, nachdem sie einen Kaffee getrunken **hatte** |

@@ -68,3 +68,17 @@
 | **den Zug erwischen** | встигнути на поїзд |
 
 Див. також [Teil 3: діалоги з озвучкою](#/dtz/sprechen-teil3) і [Фрази для розмови](#/dtz/sprechen-frazy).
+
+## Діалог про вечірку для викладачки
+
+- A: Wie wäre es, wenn wir eine kleine Überraschungsparty für unsere Kursleiterin machen? Was haltet ihr davon?
+- B: Super Idee! Bevor wir einkaufen, sollten wir aber den Ort klären.
+- A: Wir können gern bei mir feiern. Würdest du das Essen besorgen?
+- B: Klar, das übernehme ich. Könntest du die anderen einladen, während ich einkaufe?
+- A: Ja, darum kümmere ich mich. Nachdem du alles bezahlt hast, teilen wir die Kosten auf.
+- B: Das klingt nach einem guten Plan!
+
+Порядок: пропозиція → думка партнера → заперечення з причиною → розподіл завдань → підсумок. Заперечення: Das kommt für mich leider nicht infrage, weil ich am Freitag arbeite. Aber ich könnte …
+
+- klären, etwas: den Ort klären (без über)
+- die anderen, alle anderen (після артикля -en)
