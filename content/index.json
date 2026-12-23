@@ -821,6 +821,51 @@
                 "en": "B2 course, cost refunds and an email."
               },
               "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/termin-jobcenter",
+              "type": "phr",
+              "title": {
+                "uk": "Термін у Jobcenter",
+                "ru": "Термин в Jobcenter",
+                "en": "Jobcenter appointment"
+              },
+              "desc": {
+                "uk": "Що сказати й узяти з собою.",
+                "ru": "Что сказать и взять с собой.",
+                "en": "What to say and bring."
+              },
+              "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/b2-prava",
+              "type": "rule",
+              "title": {
+                "uk": "Права на курс B2",
+                "ru": "Права на курс B2",
+                "en": "B2 course rights"
+              },
+              "desc": {
+                "uk": "Закони, строки і що робити при відмові.",
+                "ru": "Законы, сроки и что делать при отказе.",
+                "en": "Laws, deadlines and what to do if refused."
+              },
+              "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/mein-plan",
+              "type": "phr",
+              "title": {
+                "uk": "Мій план",
+                "ru": "Мой план",
+                "en": "My plan"
+              },
+              "desc": {
+                "uk": "Чернетка плану німецькою для показу.",
+                "ru": "Черновик плана на немецком для показа.",
+                "en": "A German draft plan to show."
+              },
+              "updated": "2026-12-23"
             }
           ]
         }
