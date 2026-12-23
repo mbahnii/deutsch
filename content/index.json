@@ -778,6 +778,51 @@
               "updated": "2026-11-11"
             }
           ]
+        },
+        {
+          "title": {
+            "uk": "Документи та Jobcenter",
+            "ru": "Документы и Jobcenter",
+            "en": "Documents and Jobcenter"
+          },
+          "icon": "📄",
+          "desc": {
+            "uk": "Заяви, листи, курси.",
+            "ru": "Заявления, письма, курсы.",
+            "en": "Applications, letters, courses."
+          },
+          "pages": [
+            {
+              "slug": "deutsch/weiterbewilligung",
+              "type": "rule",
+              "title": {
+                "uk": "Продовження виплат",
+                "ru": "Продление выплат",
+                "en": "Renewing benefits"
+              },
+              "desc": {
+                "uk": "Як подати заяву й що додати.",
+                "ru": "Как подать заявление и что приложить.",
+                "en": "How to apply and what to attach."
+              },
+              "updated": "2026-12-23"
+            },
+            {
+              "slug": "deutsch/jobcenter-b2",
+              "type": "rule",
+              "title": {
+                "uk": "Jobcenter і курс B2",
+                "ru": "Jobcenter и курс B2",
+                "en": "Jobcenter and B2"
+              },
+              "desc": {
+                "uk": "Курс B2, відшкодування витрат і лист.",
+                "ru": "Курс B2, возмещение расходов и письмо.",
+                "en": "B2 course, cost refunds and an email."
+              },
+              "updated": "2026-12-23"
+            }
+          ]
         }
       ]
     },
